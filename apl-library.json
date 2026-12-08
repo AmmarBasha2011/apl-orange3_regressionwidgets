@@ -1,0 +1,20 @@
+{
+  "name": "orange3_regressionwidgets",
+  "package": "orange3-regressionwidgets",
+  "version": "1.0.0",
+  "title": "مكتبة orange3_regressionwidgets — مكتبة orangecontrib للغة APL للغة APL",
+  "description": "مكتبة orangecontrib للغة APL. كلمات عربية للغة APL تلف حزمة orangecontrib.",
+  "entry": "orange3_regressionwidgets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "orange3-regressionwidgets"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orange3_regressionwidgets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orange3_regressionwidgets"
+}
